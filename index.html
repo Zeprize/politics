@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Westminster to the Nations: UK Politics Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Westminster to the Nations</h1>
+    <p>Rise from backbencher to national figure across Westminster, devolved institutions, and your party machine.</p>
+  </header>
+
+  <main>
+    <section class="panel" id="career-panel">
+      <h2>Your Politician</h2>
+      <div class="grid two-col">
+        <label>
+          Name
+          <input id="name" placeholder="e.g. Alex Morgan" />
+        </label>
+        <label>
+          Party
+          <select id="party"></select>
+        </label>
+        <label>
+          Nation Base
+          <select id="nation"></select>
+        </label>
+        <label>
+          Faction
+          <select id="faction"></select>
+        </label>
+      </div>
+      <button id="start-btn">Start Career</button>
+      <div id="status"></div>
+    </section>
+
+    <section class="panel hidden" id="dashboard">
+      <h2>Parliamentary Dashboard</h2>
+      <div class="grid cards">
+        <article>
+          <h3>Term</h3>
+          <p id="term"></p>
+        </article>
+        <article>
+          <h3>Role</h3>
+          <p id="role"></p>
+        </article>
+        <article>
+          <h3>Influence</h3>
+          <p id="influence"></p>
+        </article>
+        <article>
+          <h3>Media Profile</h3>
+          <p id="media"></p>
+        </article>
+      </div>
+
+      <h3>Institutions & Power Blocks</h3>
+      <div class="grid cards" id="institutions"></div>
+
+      <h3>Party Structure</h3>
+      <div class="grid cards" id="party-structure"></div>
+
+      <h3>Policy Agenda</h3>
+      <ul id="agenda"></ul>
+
+      <h3>Monthly Decision</h3>
+      <p id="event-text"></p>
+      <div id="choices" class="choices"></div>
+
+      <h3>Career Log</h3>
+      <ol id="log"></ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Systems included: House of Commons, House of Lords influence, Cabinet, Shadow Cabinet, Whips, Constituency Party, NEC-style bodies, Holyrood, Senedd, Stormont, London Assembly, and local government pathways.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
